@@ -208,6 +208,8 @@ TYPES = {
 }
 
 TASKS = {
+    "Creative Direction": "Dirección creativa",
+    "Scriptwriting": "Guion",
     "Animated Elements": "Elementos animados",
     "Animated Text and Elements": "Texto y elementos animados",
     "Audio Mixing": "Mezcla de audio",
@@ -272,6 +274,7 @@ INDUSTRIES = {
 }
 
 DESCS = {
+ "NFC.cool": "Un vídeo explicativo de diez minutos para el YouTube de NFC.cool, el estudio independiente detrás de NFC.cool Business Card. Cuenta la historia de la tarjeta de visita, de la invención del papel a la tarjeta digital, como un collage de papel animado, y luego explica cómo funciona una tarjeta digital. Lo escribí, lo diseñé y lo edité, y corté seis shorts a partir de él.",
  "Coca-Cola": "Vídeo corporativo de uso interno, con materiales de Coca-Cola Europacific e imágenes de archivo con licencia.",
  "UNESCO": "Vídeo corporativo de uso interno, con voz en off e imágenes de archivo con licencia, para la UNESCO y su programa O3 (Our Rights, Our Lives, Our Future).",
  "FAT Brands Inc.": "Entrevistas con máster franquiciados de FAT Brands, montadas en un reel narrativo de momentos destacados. FAT Brands es propietaria de Fatburger, Johnny Rockets, Round Table Pizza y Marble Slab Creamery, entre otras.",
@@ -299,7 +302,6 @@ DESCS = {
  "Perfect Jeans": "Anuncio para Perfect Jeans, una marca danesa de vaqueros. Para web, redes sociales y televisión (TV2). El público objetivo son mujeres de entre 35 y 65 años y familias.",
  "ThinkShop By The Garden": "Vídeo explicativo con entrevista e imágenes de apoyo para The Garden, promocionando su programa de desarrollo profesional ThinkShop.",
  "Southern Pipe & Supply": "Vídeo de testimonio multicámara de 3 minutos con empleados de Southern Pipe. Southern Pipe & Supply suministra fontanería, climatización y material industrial en el sureste de Estados Unidos.",
- "Savage Training Group": "18 vídeos de formación para Savage Training Group, una organización de formación de fuerzas de seguridad. Aquí solo se muestran tres lecciones de ejemplo, no las 18.",
  "Five Oaks": "Vídeos educativos, vídeos de evento y anuncios para Five Oaks, un centro de investigación y educación dedicado a la conservación de humedales y a las poblaciones de aves acuáticas.",
  "FEAM Aero": "Vídeo corporativo sin sonido, con elementos animados, para un stand de feria, para FEAM Aero: mantenimiento de aeronaves y servicios de línea.",
 }

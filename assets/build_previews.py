@@ -34,6 +34,7 @@ OVERRIDES = {
     "similarweb.mp4": 285,                      # three seconds later than it chose
     "snowlodge.mp4": 35,                        # later, once the room is full
     "savage-4-investigative-errors.mp4": 18,    # the host beside the bars building
+    "nfc-history.mp4": 3,                       # the Steve Jobs page building up
 }
 
 SRC_DIR = pathlib.Path("assets/video")

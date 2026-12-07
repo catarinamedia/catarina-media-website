@@ -1,0 +1,268 @@
+<!-- GENERATED FILE - DO NOT EDIT.
+     Built from assets/source.html by ./build.sh.
+     Anything written here is deleted the next time the build runs.
+     Edit assets/source.html or assets/site.css, then run ./build.sh. -->
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo hice The History of the Business Card para NFC.cool - Catarina Fidalgo</title>
+<meta name="description" content="Diez minutos, seis siglos, un collage de papel. Cómo hice un vídeo explicativo animado para NFC.cool, del primer briefing al render final, y los seis shorts que salieron de él.">
+<link rel="canonical" href="https://catarina.media/es/blog/making-the-history-of-the-business-card/">
+<link rel="alternate" hreflang="en" href="https://catarina.media/blog/making-the-history-of-the-business-card/">
+<link rel="alternate" hreflang="pt-PT" href="https://catarina.media/pt/blog/making-the-history-of-the-business-card/">
+<link rel="alternate" hreflang="es-ES" href="https://catarina.media/es/blog/making-the-history-of-the-business-card/">
+<link rel="alternate" hreflang="x-default" href="https://catarina.media/blog/making-the-history-of-the-business-card/">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<!-- Exact sizes for every surface that asks, so nothing is scaled: 16 and 32
+     are the tab at 1x and 2x, which is where a resized 96 looked soft. -->
+<link rel="icon" href="/assets/favicon-16.v3.png" type="image/png" sizes="16x16">
+<link rel="icon" href="/assets/favicon-32.v3.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/favicon-48.v3.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.v3.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-192.v3.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.v3.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cómo hice The History of the Business Card para NFC.cool">
+<meta property="og:description" content="Diez minutos, seis siglos, un collage de papel. Cómo hice un vídeo explicativo animado para NFC.cool, del primer briefing al render final, y los seis shorts que salieron de él.">
+<meta property="og:url" content="https://catarina.media/es/blog/making-the-history-of-the-business-card/">
+<meta property="og:image" content="https://catarina.media/assets/img/blog/nfc-history-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://catarina.media/assets/img/blog/nfc-history-og.jpg">
+<link rel="stylesheet" href="../../../assets/site.css?v=cd5">
+
+<!-- Google Analytics (GA4), behind consent. It also measures Google Ads
+     conversions (generate_lead, imported into Ads). Analytics sets a cookie,
+     so under EU law it may not run until the visitor agrees. Nothing here loads until consent is stored: no script is fetched,
+     no cookie is written, no request reaches Google. Declining is remembered
+     too, so the bar is not shown again.
+     The choice lives in localStorage, not a cookie - storing a consent record
+     in a cookie you have not yet been allowed to set is its own problem. -->
+<script>
+  (function () {
+    var GA_ID = "G-DS7JJYXNM5";
+    var KEY = "cm-consent";
+
+    function load() {
+      if (!/^G-[A-Z0-9]+$/.test(GA_ID) || window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      // Consent Mode v2. This only runs after the visitor said yes, so
+      // the state is "granted" from the first call. Google Ads in the EU
+      // needs ad_user_data and ad_personalization stated explicitly, or it
+      // will not count conversions. Personalisation stays denied: ads are
+      // measured, never used to follow anyone around the web.
+      window.gtag("consent", "default", {
+        analytics_storage: "granted",
+        ad_storage: "granted",
+        ad_user_data: "granted",
+        ad_personalization: "denied"
+      });
+      window.gtag("js", new Date());
+      window.gtag("config", GA_ID, { anonymize_ip: true });
+    }
+
+    function stored() {
+      try { return localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+
+    // Exposed so the bar and the privacy page can call them.
+    window.setConsent = function (yes) {
+      try { localStorage.setItem(KEY, yes ? "granted" : "denied"); } catch (e) {}
+      var bar = document.getElementById("cookieBar");
+      if (bar) bar.hidden = true;
+      if (yes) load();
+      else if (window.__gaLoaded && window.gtag) {
+        // Withdrawn after it had loaded: stop it for the rest of this page.
+        window.gtag("consent", "update", {
+          analytics_storage: "denied",
+          ad_storage: "denied",
+          ad_user_data: "denied",
+          ad_personalization: "denied"
+        });
+      }
+    };
+
+    window.resetConsent = function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      var bar = document.getElementById("cookieBar");
+      if (bar) bar.hidden = false;
+    };
+
+    if (stored() === "granted") load();
+
+    // Show the bar only when no choice has been made yet.
+    document.addEventListener("DOMContentLoaded", function () {
+      if (stored()) return;
+      var bar = document.getElementById("cookieBar");
+      if (bar) bar.hidden = false;
+    });
+  })();
+</script>
+<script>
+  /* Applied before the page paints, so a dark-theme visitor never sees a
+     white flash. An explicit choice is remembered; otherwise the system
+     setting decides and nothing is stamped on the element. */
+  (function () {
+    // Browsers remember where you were on a page and put you back there on
+    // your next visit. For a one-screen page that means arriving halfway down
+    // the contact form with the heading already scrolled past. Turn it off and
+    // start at the top unless the URL actually asks for a section.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (!location.hash) window.scrollTo(0, 0);
+    try {
+      var t = localStorage.getItem("cm-theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    window.toggleTheme = function () {
+      var el = document.documentElement, cur = el.getAttribute("data-theme");
+      if (!cur) {
+        cur = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var next = cur === "dark" ? "light" : "dark";
+      el.setAttribute("data-theme", next);
+      try { localStorage.setItem("cm-theme", next); } catch (e) {}
+    };
+  })();
+</script>
+<script>
+  (function () {
+  })();
+</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://catarina.media/#catarina","name":"Catarina Fidalgo","url":"https://catarina.media/","image":"https://catarina.media/assets/img/catarina-portrait.jpg","jobTitle":"Creative Director and Video Editor","description":"Creative director and video editor, based in Portugal. Commercials, brand films, campaigns, YouTube and social video, in English, Portuguese and Spanish.","address":{"@type":"PostalAddress","addressCountry":"PT"},"sameAs":["https://www.youtube.com/@catarinamedia","https://www.instagram.com/catarina.media/"],"knowsLanguage":[{"@type":"Language","name":"English","alternateName":"en"},{"@type":"Language","name":"Portuguese","alternateName":"pt"},{"@type":"Language","name":"Spanish","alternateName":"es"}],"knowsAbout":["Consultation calls","Creative direction","Concepts & campaign ideas","Audience & message","Script writing","Video editing","Casting & directing voiceover actors","Visual effects","Animated elements & motion graphics","Color grading & correction","Sound design & mixing","Licensed music & stock footage","Case study & results videos","Campaign cut-downs","Ad versions for testing","Social content plans","Brand video guidelines","Subtitling"]},{"@type":"WebSite","@id":"https://catarina.media/#website","url":"https://catarina.media/","name":"Catarina Fidalgo","inLanguage":"es-ES","publisher":{"@id":"https://catarina.media/#catarina"}}]}</script>
+</head>
+<body>
+  <div class="lang-bar">
+    <div class="container">
+      <div class="lang-switch" aria-label="Language"><a href="https://catarina.media/blog/making-the-history-of-the-business-card/">EN</a><a href="../../../pt/blog/">PT</a><span class="lang-current" aria-current="true">ES</span></div>
+      <button class="theme-toggle" type="button" onclick="toggleTheme()"
+              aria-label="Light or dark" title="Light or dark">
+        <svg class="icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+        <svg class="icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="container">
+    <header class="site">
+      <div class="brand-block">
+        <div class="brand">Catarina <i>Fidalgo</i>
+      </div>
+        <span class="brand-tag">Dirección Creativa &amp; Posproducción</span>
+      </div>
+      <nav class="main" id="siteNav">
+        <a href="../../../es/">Inicio</a>
+        <a href="../../../es/#portfolio">Portafolio</a>
+        <a href="../../../es/about/">Sobre mí</a>
+        <a href="../../../es/services/">Servicios</a>
+        <a href="../../../es/agencies/">Para Agencias</a>
+        <a href="../../../es/blog/" class="active">Blog</a>
+        <a href="../../../es/contact/">Contacto</a>
+      </nav>
+    </header>
+  </div>
+  <div class="container section">
+    <article class="article">
+      <h1>Cómo hice The History of the Business Card para NFC.cool</h1>
+      <figure class="post-hero">
+          <img src="../../../assets/img/blog/nfc-history-1400.webp"
+               srcset="../../../assets/img/blog/nfc-history-640.webp 640w, ../../../assets/img/blog/nfc-history-900.webp 900w, ../../../assets/img/blog/nfc-history-1400.webp 1400w"
+               sizes="(max-width: 560px) 100vw, 520px"
+               width="1672" height="941" alt="A paper collage page from the video: red Chinese visiting cards, a lantern, a gate and a blue and white vase under the label 1400s China" fetchpriority="high">
+        </figure>
+      <p class="lede">En noviembre, NFC.cool me llamó para algo más que editar: dirección creativa, contenido y
+el marketing que lo rodea. NFC.cool es el estudio independiente detrás de NFC.cool Business Card, una app
+para compartir tus datos de contacto con un toque. El primer gran proyecto ya está en su canal de YouTube:
+<a href="https://www.youtube.com/watch?v=EDrxeeOpadg">The History of the Business Card</a>, un vídeo explicativo animado de diez minutos.</p>
+
+<p>Es el tipo de proyecto que más me gusta, porque el trabajo fue mucho más allá de la edición. Esto es lo
+que llevó, del primer briefing al render final.</p>
+
+<h3>El briefing cambió, y para mejor</h3>
+<p>Empezó como una serie. Escribí una propuesta para diez episodios cortos, cada uno explicando una idea
+sobre la app, con títulos, personajes, un estilo visual y un guion de ejemplo, e hice el storyboard del
+primer episodio para que Nico Stanciu, el fundador de NFC.cool, pudiera verlo antes de animar nada.</p>
+<p>A medida que crecía el guion, la segunda mitad empezó a parecer un anuncio. Dimos marcha atrás. El vídeo
+pasó a ser primero un explicativo: de dónde viene la tarjeta de visita, qué es en realidad una tarjeta
+digital y, solo al final, el producto. Más tarde dejó de ser un episodio y se convirtió en una sola
+película, con un título sencillo.</p>
+
+<h3>Investigación, y después más investigación</h3>
+<p>Antes de escribir, repasé todo el producto, la biblioteca 3D de la marca y el material que ya tenían,
+para saber qué existía y qué habría que hacer.</p>
+<p>La historia pedía el mismo cuidado. La apertura recorre tarjetas de visita famosas: la de Steve Jobs,
+vendida en subasta por 181 183 dólares, y después Lincoln, Houdini, Newton y Walt Disney. Cada precio y
+cada fecha salen de un registro de subasta, una colección de museo o una fuente publicada. Algunas
+afirmaciones populares no pasaron la comprobación, como la idea de que el 88% de las tarjetas
+acaban en la basura en una semana, que resulta venir de un blog sin ninguna fuente. Las fuentes están en
+la pantalla final.</p>
+
+<h3>Seis siglos en diez minutos</h3>
+<p>La historia empieza antes del papel, con Cai Lun, el funcionario de la corte china al que se atribuye
+su invención, y sigue el papel por la Ruta de la Seda hasta Bagdad y las primeras imprentas de Europa.
+Luego llega la tarjeta: las tarjetas de visita chinas enviadas por delante para anunciar una visita, las
+tarjetas comerciales de Londres que hacían de mapa porque las calles no tenían números, las tarjetas
+victorianas con la esquina doblada y sus reglas, el Rolodex y, por último, el móvil.</p>
+<p>La segunda mitad explica con palabras sencillas qué es una tarjeta de visita digital: cómo funciona el
+toque, por qué la otra persona no necesita una app, qué significa editar una vez y actualizarlo en todas
+partes, y quién la usa. NFC.cool solo aparece en los últimos minutos.</p>
+
+<h3>Un mundo hecho de papel</h3>
+<p>Quería que no se pareciera a nada más en su categoría, así que cada época es una página de un collage
+de papel: papeles rasgados, objetos recortados, cinta adhesiva y notas a mano, en capas para que la cámara
+se mueva entre ellas. Los papeles están teñidos con los azules exactos de la web de NFC.cool. Cuando la
+historia llega al presente, la app también llega: convertí 22 de las escenas 3D de la propia web de
+NFC.cool en recortes de papel, para que el producto y la historia vivan en el mismo mundo.</p>
+
+<h3>Una animación que sigue a la voz</h3>
+<p>La voz en off fue lo primero. La escribí para ser escuchada, con una nota de tono en cada línea, y una
+vez grabada se convirtió en la línea de tiempo. La animación está hecha con código, con cada movimiento
+atado a una palabra de la voz en off. Si la imagen pelea con la voz, gana la voz.</p>
+
+<h3>Cincuenta rondas</h3>
+<p>Cada ronda dio una versión numerada, revisada fotograma a fotograma y enviada a Nico con una nota corta
+sobre lo que cambió. El archivo que entregué es la versión 50. Por el camino ganó un retrato auténtico de
+Cai Lun, una línea de tiempo de los años 1400 a hoy, la sección victoriana completa de vuelta y un final
+con códigos QR que de verdad se pueden escanear.</p>
+
+<h3>Seis shorts a partir de una película</h3>
+<p>Un vídeo de diez minutos hace un trabajo. Los shorts verticales hacen otro, así que corté seis, cada
+uno de menos de un minuto y capaz de funcionar solo: la tarjeta de visita de 181 000 dólares de Steve
+Jobs, de dónde vienen las tarjetas de visita, papel contra digital, tocar o escanear, tarjetas digitales
+en conferencias y tarjetas digitales para equipos.</p>
+
+<h3>Las herramientas, con honestidad</h3>
+<p>Usé IA donde ahorraba tiempo sin restar calidad: ElevenLabs para la voz, generadores de imágenes para
+los retratos y algunos de los papeles (están acreditados al final), y Claude como asistente para la
+investigación, la verificación de datos y el trabajo de producción más repetitivo. Nunca trabajó solo. La
+idea, la historia, el aspecto, lo que tiene gracia, lo que es verdad y cuándo estaba terminado fueron
+decisiones mías.</p>
+
+<p><a href="https://www.youtube.com/watch?v=EDrxeeOpadg">Mira The History of the Business Card</a>. Y si tu producto es difícil de explicar en una
+frase, es justo el tipo de briefing que me gusta. <a href="../../contact/">Escríbeme</a>.</p>
+      <a class="back-link" href="../../../es/blog/">&larr; Todos los artículos</a>
+    </article>
+  </div>
+  <footer class="site">
+    <div class="container">
+      <div class="foot-brand">
+        <div class="foot-logo">Catarina <i>Fidalgo</i></div>
+        <div class="foot-service">Dirección Creativa &amp; Posproducción</div>
+        <div class="foot-link"><a href="https://www.youtube.com/@catarinamedia" target="_blank" rel="noopener">Ensayos en vídeo en YouTube →</a></div>
+        <div class="copy">&copy; 2026 Catarina Fidalgo &middot; Todos los derechos reservados</div>
+      </div>
+      <div class="foot-cta">
+        <a class="btn btn--ghost-light" href="../../../es/contact/">Empezar un proyecto</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
