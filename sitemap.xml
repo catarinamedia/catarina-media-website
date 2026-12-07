@@ -179,6 +179,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://catarina.media/blog/how-i-build-an-animated-explainer/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://catarina.media/blog/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.6</priority>
@@ -199,6 +204,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://catarina.media/blog/working-with-claude-honestly/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://catarina.media/es/blog/ai-video-needs-an-editor/</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.5</priority>
@@ -211,6 +221,11 @@
   <url>
     <loc>https://catarina.media/es/blog/freelance-video-editor-portugal/</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://catarina.media/es/blog/how-i-build-an-animated-explainer/</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -234,6 +249,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://catarina.media/es/blog/working-with-claude-honestly/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://catarina.media/pt/blog/ai-video-needs-an-editor/</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.5</priority>
@@ -246,6 +266,11 @@
   <url>
     <loc>https://catarina.media/pt/blog/freelance-video-editor-portugal/</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://catarina.media/pt/blog/how-i-build-an-animated-explainer/</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -266,6 +291,11 @@
   <url>
     <loc>https://catarina.media/pt/blog/what-to-send-your-editor/</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://catarina.media/pt/blog/working-with-claude-honestly/</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>

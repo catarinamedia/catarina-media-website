@@ -1,0 +1,257 @@
+<!-- GENERATED FILE - DO NOT EDIT.
+     Built from assets/source.html by ./build.sh.
+     Anything written here is deleted the next time the build runs.
+     Edit assets/source.html or assets/site.css, then run ./build.sh. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I made a ten-minute film with Claude. Here&#x27;s what it can&#x27;t do. - Catarina Fidalgo</title>
+<meta name="description" content="What an AI assistant actually did on The History of the Business Card, and the seven things it couldn&#x27;t do, with real examples.">
+<link rel="canonical" href="https://catarina.media/blog/working-with-claude-honestly/">
+<link rel="alternate" hreflang="en" href="https://catarina.media/blog/working-with-claude-honestly/">
+<link rel="alternate" hreflang="pt-PT" href="https://catarina.media/pt/blog/working-with-claude-honestly/">
+<link rel="alternate" hreflang="es-ES" href="https://catarina.media/es/blog/working-with-claude-honestly/">
+<link rel="alternate" hreflang="x-default" href="https://catarina.media/blog/working-with-claude-honestly/">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<!-- Exact sizes for every surface that asks, so nothing is scaled: 16 and 32
+     are the tab at 1x and 2x, which is where a resized 96 looked soft. -->
+<link rel="icon" href="/assets/favicon-16.v3.png" type="image/png" sizes="16x16">
+<link rel="icon" href="/assets/favicon-32.v3.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/favicon-48.v3.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.v3.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-192.v3.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.v3.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I made a ten-minute film with Claude. Here&#x27;s what it can&#x27;t do.">
+<meta property="og:description" content="What an AI assistant actually did on The History of the Business Card, and the seven things it couldn&#x27;t do, with real examples.">
+<meta property="og:url" content="https://catarina.media/blog/working-with-claude-honestly/">
+<meta property="og:image" content="https://catarina.media/assets/img/blog/nfc-claude-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://catarina.media/assets/img/blog/nfc-claude-og.jpg">
+<link rel="stylesheet" href="../../assets/site.css?v=cd5">
+
+<!-- Google Analytics (GA4), behind consent. It also measures Google Ads
+     conversions (generate_lead, imported into Ads). Analytics sets a cookie,
+     so under EU law it may not run until the visitor agrees. Nothing here loads until consent is stored: no script is fetched,
+     no cookie is written, no request reaches Google. Declining is remembered
+     too, so the bar is not shown again.
+     The choice lives in localStorage, not a cookie - storing a consent record
+     in a cookie you have not yet been allowed to set is its own problem. -->
+<script>
+  (function () {
+    var GA_ID = "G-DS7JJYXNM5";
+    var KEY = "cm-consent";
+
+    function load() {
+      if (!/^G-[A-Z0-9]+$/.test(GA_ID) || window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      // Consent Mode v2. This only runs after the visitor said yes, so
+      // the state is "granted" from the first call. Google Ads in the EU
+      // needs ad_user_data and ad_personalization stated explicitly, or it
+      // will not count conversions. Personalisation stays denied: ads are
+      // measured, never used to follow anyone around the web.
+      window.gtag("consent", "default", {
+        analytics_storage: "granted",
+        ad_storage: "granted",
+        ad_user_data: "granted",
+        ad_personalization: "denied"
+      });
+      window.gtag("js", new Date());
+      window.gtag("config", GA_ID, { anonymize_ip: true });
+    }
+
+    function stored() {
+      try { return localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+
+    // Exposed so the bar and the privacy page can call them.
+    window.setConsent = function (yes) {
+      try { localStorage.setItem(KEY, yes ? "granted" : "denied"); } catch (e) {}
+      var bar = document.getElementById("cookieBar");
+      if (bar) bar.hidden = true;
+      if (yes) load();
+      else if (window.__gaLoaded && window.gtag) {
+        // Withdrawn after it had loaded: stop it for the rest of this page.
+        window.gtag("consent", "update", {
+          analytics_storage: "denied",
+          ad_storage: "denied",
+          ad_user_data: "denied",
+          ad_personalization: "denied"
+        });
+      }
+    };
+
+    window.resetConsent = function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      var bar = document.getElementById("cookieBar");
+      if (bar) bar.hidden = false;
+    };
+
+    if (stored() === "granted") load();
+
+    // Show the bar only when no choice has been made yet.
+    document.addEventListener("DOMContentLoaded", function () {
+      if (stored()) return;
+      var bar = document.getElementById("cookieBar");
+      if (bar) bar.hidden = false;
+    });
+  })();
+</script>
+<script>
+  /* Applied before the page paints, so a dark-theme visitor never sees a
+     white flash. An explicit choice is remembered; otherwise the system
+     setting decides and nothing is stamped on the element. */
+  (function () {
+    // Browsers remember where you were on a page and put you back there on
+    // your next visit. For a one-screen page that means arriving halfway down
+    // the contact form with the heading already scrolled past. Turn it off and
+    // start at the top unless the URL actually asks for a section.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (!location.hash) window.scrollTo(0, 0);
+    try {
+      var t = localStorage.getItem("cm-theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    window.toggleTheme = function () {
+      var el = document.documentElement, cur = el.getAttribute("data-theme");
+      if (!cur) {
+        cur = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var next = cur === "dark" ? "light" : "dark";
+      el.setAttribute("data-theme", next);
+      try { localStorage.setItem("cm-theme", next); } catch (e) {}
+    };
+  })();
+</script>
+<script>
+  (function () {
+  })();
+</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://catarina.media/#catarina","name":"Catarina Fidalgo","url":"https://catarina.media/","image":"https://catarina.media/assets/img/catarina-portrait.jpg","jobTitle":"Creative Director and Video Editor","description":"Creative director and video editor, based in Portugal. Commercials, brand films, campaigns, YouTube and social video, in English, Portuguese and Spanish.","address":{"@type":"PostalAddress","addressCountry":"PT"},"sameAs":["https://www.youtube.com/@catarinamedia","https://www.instagram.com/catarina.media/"],"knowsLanguage":[{"@type":"Language","name":"English","alternateName":"en"},{"@type":"Language","name":"Portuguese","alternateName":"pt"},{"@type":"Language","name":"Spanish","alternateName":"es"}],"knowsAbout":["Consultation calls","Creative direction","Concepts & campaign ideas","Audience & message","Script writing","Video editing","Casting & directing voiceover actors","Visual effects","Animated elements & motion graphics","Color grading & correction","Sound design & mixing","Licensed music & stock footage","Case study & results videos","Campaign cut-downs","Ad versions for testing","Social content plans","Brand video guidelines","Subtitling"]},{"@type":"WebSite","@id":"https://catarina.media/#website","url":"https://catarina.media/","name":"Catarina Fidalgo","inLanguage":"en","publisher":{"@id":"https://catarina.media/#catarina"}}]}</script>
+</head>
+<body>
+  <div class="lang-bar">
+    <div class="container">
+      <div class="lang-switch" aria-label="Language"><span class="lang-current" aria-current="true">EN</span><a href="https://catarina.media/pt/blog/working-with-claude-honestly/">PT</a><a href="../../es/blog/">ES</a></div>
+      <button class="theme-toggle" type="button" onclick="toggleTheme()"
+              aria-label="Light or dark" title="Light or dark">
+        <svg class="icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+        <svg class="icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="container">
+    <header class="site">
+      <div class="brand-block">
+        <div class="brand">Catarina <i>Fidalgo</i>
+      </div>
+        <span class="brand-tag">Creative Direction &amp; Post-Production</span>
+      </div>
+      <nav class="main" id="siteNav">
+        <a href="../../">Home</a>
+        <a href="../../#portfolio">Portfolio</a>
+        <a href="../../about/">About</a>
+        <a href="../../services/">Services</a>
+        <a href="../../agencies/">For Agencies</a>
+        <a href="../../blog/" class="active">Blog</a>
+        <a href="../../contact/">Contact</a>
+      </nav>
+    </header>
+  </div>
+  <div class="container section">
+    <article class="article">
+      <h1>I made a ten-minute film with Claude. Here's what it can't do.</h1>
+      <figure class="post-hero">
+          <img src="../../assets/img/blog/nfc-claude-1400.webp"
+               srcset="../../assets/img/blog/nfc-claude-640.webp 640w, ../../assets/img/blog/nfc-claude-900.webp 900w, ../../assets/img/blog/nfc-claude-1400.webp 1400w"
+               sizes="(max-width: 560px) 100vw, 520px"
+               width="1672" height="941" alt="A paper collage page from the video: a terminal window running NFC.cool commands under the label Bring your AI assistant, with notes for Claude Code, Codex and Cursor" fetchpriority="high">
+        </figure>
+      <p class="lede">I'll say it plainly: a lot of <a href="https://www.youtube.com/watch?v=EDrxeeOpadg">The History of the Business Card</a>, the
+explainer I made for NFC.cool, was made with Claude, Anthropic's AI assistant. Not one prompt and a
+finished video. Hours of it, every working day for weeks, in one long chat that doubled as my production
+office.</p>
+
+<p>I'm writing this because the conversation about AI in creative work swings between two stories. Either
+it does everything and editors are finished, or it's useless and you can tell. Neither matches what I
+saw. So here are both sides, with real examples.</p>
+
+<h3>What Claude actually did</h3>
+<ul>
+<li><strong>Research and fact-checking.</strong> It read the sources, pulled out the dates and prices, and
+told me when a famous story didn't hold up. The claim that 88% of business cards are thrown away within a
+week turned out to trace back to a blog post with no source. Several of the famous cards I wanted in the
+opening turned out to have stranger, truer stories than the versions everyone repeats.</li>
+<li><strong>Drafting scripts in my format.</strong> Short lines, tone notes in brackets, numbers written
+out for the voice. I rewrote, cut and redirected, but it gave me something to push against fast.</li>
+<li><strong>Building the animation.</strong> The film is animated in code, and Claude wrote and ran that
+code, timing each movement to the words in my recorded voiceover.</li>
+<li><strong>The repetitive production work.</strong> Cutting out dozens of props and papers, matching them
+to the brand's blues, turning the website's 3D scenes into paper cut-outs, rendering version after
+version, and checking frames for errors.</li>
+<li><strong>The admin.</strong> Logging my hours, adding up my days, and drafting the end-of-day update for
+the client.</li>
+</ul>
+<p>That's a lot. Without it, one person couldn't have made a film like this in a few weeks.</p>
+
+<h3>What it can't do</h3>
+<p><strong>It doesn't know what the idea is.</strong> The famous-cards opening was mine: Steve Jobs for the
+tech crowd, a rabbit coming out of Houdini's hat holding his card, a card falling from the tree onto
+Newton. The paper collage look was mine. Turning a sales pitch back into an explainer was mine. Claude
+executed ideas well. It didn't have them.</p>
+<p><strong>It doesn't know when to stop.</strong> Early on, I asked to see a proposal as text so we could
+argue about it. It went ahead and built the whole designed PDF instead. Nicely made, and not what I asked
+for. I ended up saying "text first, nothing gets built" at the start of almost every task.</p>
+<p><strong>It fills gaps with assumptions.</strong> When I mentioned footage from Web Summit, it started
+planning around reactions from real people at the event. There weren't any. The footage was of the setup
+the night before. It corrected itself as soon as I said so, but it had already built on something that
+didn't exist.</p>
+<p><strong>Its taste is safe.</strong> When I asked for a punchy opening, its first options were fine:
+accurate, tidy, forgettable. I had to say no, and no again, until the details were good enough. On the
+voice, its first suggestion was to drop the bracket tone notes that I knew worked.</p>
+<p><strong>It misses things a viewer would see.</strong> It checks its own renders, and it catches real
+mistakes: broken handwriting, a vase that was suddenly too big, a stray phone behind a badge. But I'm the
+one who spotted a price tag blinking out a second too early at the start of the Lincoln section. Every
+version still got watched by me, frame by frame.</p>
+<p><strong>It can't take responsibility.</strong> Licensing, rights, and whether a character can appear in
+a brand's video are not things I hand to an AI. Neither is deciding whether a fact is solid enough to say
+out loud. It can find the source. I decide whether I trust it.</p>
+<p><strong>It stops when I stop.</strong> It works inside the session. When I closed the laptop, renders
+that were still running could just be cut off, and the next day started with finishing them.</p>
+
+<h3>So, will AI replace editors?</h3>
+<p>Not this kind of editing. What it replaces is the slow, mechanical part: the cut-outs, the re-renders,
+the hunting through sources. What's left is the part that was always the job: deciding what the story
+is, what it looks like, what's funny, what's true, and when it's finished.</p>
+<p>I'd rather be honest about using it than pretend I don't. And I'd rather show where it falls short than
+pretend it doesn't. The film is better because of both. The full process is in
+<a href="../how-i-build-an-animated-explainer/">how I build an animated explainer</a>.</p>
+      <a class="back-link" href="../../blog/">&larr; All posts</a>
+    </article>
+  </div>
+  <footer class="site">
+    <div class="container">
+      <div class="foot-brand">
+        <div class="foot-logo">Catarina <i>Fidalgo</i></div>
+        <div class="foot-service">Creative Direction &amp; Post-Production</div>
+        <div class="foot-link"><a href="https://www.youtube.com/@catarinamedia" target="_blank" rel="noopener">Video essays on YouTube →</a></div>
+        <div class="copy">&copy; 2026 Catarina Fidalgo &middot; All rights reserved</div>
+      </div>
+      <div class="foot-cta">
+        <a class="btn btn--ghost-light" href="../../contact/">Start a project</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
